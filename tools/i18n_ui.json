@@ -1,0 +1,1302 @@
+{
+  "default": {
+    "toc": "Contents",
+    "old_testament": "Old Testament",
+    "new_testament": "New Testament",
+    "back_to_toc": "Contents",
+    "search_hint": "Navigation: left bookmarks sidebar • Full-text search: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Pentateuch",
+      "historical": "Historical Books",
+      "poetic": "Poetic & Wisdom Books",
+      "major_prophets": "Major Prophets",
+      "minor_prophets": "Minor Prophets",
+      "gospels": "Gospels",
+      "general_epistles": "General Epistles",
+      "pauline_epistles": "Pauline Epistles"
+    }
+  },
+  "ru": {
+    "toc": "Содержание",
+    "old_testament": "Ветхий Завет",
+    "new_testament": "Новый Завет",
+    "chapter": "Глава",
+    "psalm": "Псалом",
+    "back_to_toc": "Содержание",
+    "search_hint": "Навигация: левая панель рубрик PDF • Полнотекстовый поиск: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Пятикнижие Моисеево",
+      "historical": "Исторические книги",
+      "poetic": "Поэтические и учительные",
+      "major_prophets": "Большие пророки",
+      "minor_prophets": "Малые пророки",
+      "gospels": "Евангелия",
+      "general_epistles": "Соборные послания",
+      "pauline_epistles": "Послания ап. Павла"
+    }
+  },
+  "uk": {
+    "toc": "Зміст",
+    "old_testament": "Старий Завіт",
+    "new_testament": "Новий Завіт",
+    "chapter": "Розділ",
+    "psalm": "Псалом",
+    "back_to_toc": "Зміст",
+    "search_hint": "Навігація: ліва панель рубрик PDF • Пошук: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "П'ятикнижжя Мойсеєве",
+      "historical": "Історичні книги",
+      "poetic": "Поетичні та навчальні книги",
+      "major_prophets": "Великі пророки",
+      "minor_prophets": "Малі пророки",
+      "gospels": "Євангелія",
+      "general_epistles": "Соборні послання",
+      "pauline_epistles": "Послання ап. Павла"
+    }
+  },
+  "be": {
+    "toc": "Змест",
+    "old_testament": "Стары Запавет",
+    "new_testament": "Новы Запавет",
+    "chapter": "Раздзел",
+    "psalm": "Псалом",
+    "back_to_toc": "Змест",
+    "search_hint": "Навігацыя: левая панэль рубрык PDF • Пошук: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Пяцікніжжа Майсеева",
+      "historical": "Гістарычныя кнігі",
+      "poetic": "Паэтычныя і навучальныя кнігі",
+      "major_prophets": "Вялікія прарокі",
+      "minor_prophets": "Малыя прарокі",
+      "gospels": "Евангеллі",
+      "general_epistles": "Саборныя пасланні",
+      "pauline_epistles": "Пасланні ап. Паўла"
+    }
+  },
+  "cu": {
+    "toc": "Оглавленіе",
+    "old_testament": "Ветхій Завѣтъ",
+    "new_testament": "Новый Завѣтъ",
+    "chapter": "Глава",
+    "psalm": "Псаломъ",
+    "back_to_toc": "Оглавленіе",
+    "search_hint": "Навигація: левая панель рубрик PDF • Поиск: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Пятикнижіе Моисеево",
+      "historical": "Историческія книги",
+      "poetic": "Учительныя книги",
+      "major_prophets": "Великіе пророки",
+      "minor_prophets": "Малые пророки",
+      "gospels": "Евангелія",
+      "general_epistles": "Соборныя посланія",
+      "pauline_epistles": "Посланія ап. Павла"
+    }
+  },
+  "bg": {
+    "toc": "Съдържание",
+    "old_testament": "Стар Завет",
+    "new_testament": "Нов Завет",
+    "chapter": "Глава",
+    "psalm": "Псалм",
+    "back_to_toc": "Съдържание",
+    "sections": {
+      "pentateuch": "Петокнижие",
+      "historical": "Исторически книги",
+      "poetic": "Поетически книги",
+      "major_prophets": "Големи пророци",
+      "minor_prophets": "Малки пророци",
+      "gospels": "Евангелия",
+      "general_epistles": "Съборни послания",
+      "pauline_epistles": "Послания на ап. Павел"
+    }
+  },
+  "sr": {
+    "toc": "Садржај",
+    "old_testament": "Стари завет",
+    "new_testament": "Нови завет",
+    "chapter": "Глава",
+    "psalm": "Псалам",
+    "back_to_toc": "Садржај",
+    "sections": {
+      "pentateuch": "Петокњижје",
+      "historical": "Историјске књиге",
+      "poetic": "Поучне књиге",
+      "major_prophets": "Велики пророци",
+      "minor_prophets": "Мали пророци",
+      "gospels": "Јеванђеља",
+      "general_epistles": "Саборне посланице",
+      "pauline_epistles": "Посланице ап. Павла"
+    }
+  },
+  "mk": {
+    "toc": "Содржина",
+    "old_testament": "Стар Завет",
+    "new_testament": "Нов Завет",
+    "chapter": "Глава",
+    "psalm": "Псалм",
+    "back_to_toc": "Содржина",
+    "sections": {
+      "pentateuch": "Петтокнижие",
+      "historical": "Историски книги",
+      "poetic": "Поетски книги",
+      "major_prophets": "Големи пророци",
+      "minor_prophets": "Мали пророци",
+      "gospels": "Евангелија",
+      "general_epistles": "Соборни посланија",
+      "pauline_epistles": "Посланија на ап. Павле"
+    }
+  },
+  "en": {
+    "toc": "Contents",
+    "old_testament": "Old Testament",
+    "new_testament": "New Testament",
+    "chapter": "Chapter",
+    "psalm": "Psalm",
+    "back_to_toc": "Contents",
+    "sections": {
+      "pentateuch": "Pentateuch",
+      "historical": "Historical Books",
+      "poetic": "Poetic & Wisdom Books",
+      "major_prophets": "Major Prophets",
+      "minor_prophets": "Minor Prophets",
+      "gospels": "Gospels",
+      "general_epistles": "General Epistles",
+      "pauline_epistles": "Pauline Epistles"
+    }
+  },
+  "de": {
+    "toc": "Inhalt",
+    "old_testament": "Altes Testament",
+    "new_testament": "Neues Testament",
+    "chapter": "Kapitel",
+    "psalm": "Psalm",
+    "back_to_toc": "Inhalt",
+    "search_hint": "Navigation: linke Lesezeichenleiste • Volltextsuche: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Fünf Bücher Mose",
+      "historical": "Geschichtsbücher",
+      "poetic": "Lehrbücher",
+      "major_prophets": "Große Propheten",
+      "minor_prophets": "Kleine Propheten",
+      "gospels": "Evangelien",
+      "general_epistles": "Katholische Briefe",
+      "pauline_epistles": "Paulusbriefe"
+    }
+  },
+  "fr": {
+    "toc": "Table des matières",
+    "old_testament": "Ancien Testament",
+    "new_testament": "Nouveau Testament",
+    "chapter": "Chapitre",
+    "psalm": "Psaume",
+    "back_to_toc": "Sommaire",
+    "search_hint": "Navigation : volet des signets à gauche • Recherche : Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Pentateuque",
+      "historical": "Livres historiques",
+      "poetic": "Livres poétiques",
+      "major_prophets": "Grands prophètes",
+      "minor_prophets": "Petits prophètes",
+      "gospels": "Évangiles",
+      "general_epistles": "Épîtres générales",
+      "pauline_epistles": "Épîtres de Paul"
+    }
+  },
+  "es": {
+    "toc": "Índice",
+    "old_testament": "Antiguo Testamento",
+    "new_testament": "Nuevo Testamento",
+    "chapter": "Capítulo",
+    "psalm": "Salmo",
+    "back_to_toc": "Índice",
+    "search_hint": "Navegación: panel izquierdo de marcadores • Búsqueda: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Pentateuco",
+      "historical": "Libros históricos",
+      "poetic": "Libros poéticos",
+      "major_prophets": "Profetas mayores",
+      "minor_prophets": "Profetas menores",
+      "gospels": "Evangelios",
+      "general_epistles": "Epístolas generales",
+      "pauline_epistles": "Epístolas paulinas"
+    }
+  },
+  "pt": {
+    "toc": "Índice",
+    "old_testament": "Antigo Testamento",
+    "new_testament": "Novo Testamento",
+    "chapter": "Capítulo",
+    "psalm": "Salmo",
+    "back_to_toc": "Índice",
+    "search_hint": "Navegação: painel esquerdo de marcadores • Busca: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Pentateuco",
+      "historical": "Livros Históricos",
+      "poetic": "Livros Poéticos",
+      "major_prophets": "Profetas Maiores",
+      "minor_prophets": "Profetas Menores",
+      "gospels": "Evangelhos",
+      "general_epistles": "Epístolas Gerais",
+      "pauline_epistles": "Epístolas Paulinas"
+    }
+  },
+  "it": {
+    "toc": "Indice",
+    "old_testament": "Antico Testamento",
+    "new_testament": "Nuovo Testamento",
+    "chapter": "Capitolo",
+    "psalm": "Salmo",
+    "back_to_toc": "Indice",
+    "search_hint": "Navigazione: pannello segnalibri a sinistra • Ricerca: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "Pentateuco",
+      "historical": "Libri storici",
+      "poetic": "Libri poetici",
+      "major_prophets": "Profeti maggiori",
+      "minor_prophets": "Profeti minori",
+      "gospels": "Vangeli",
+      "general_epistles": "Lettere cattoliche",
+      "pauline_epistles": "Lettere di Paolo"
+    }
+  },
+  "pl": {
+    "toc": "Spis treści",
+    "old_testament": "Stary Testament",
+    "new_testament": "Nowy Testament",
+    "chapter": "Rozdział",
+    "psalm": "Psalm",
+    "back_to_toc": "Spis treści",
+    "sections": {
+      "pentateuch": "Pięcioksiąg",
+      "historical": "Księgi historyczne",
+      "poetic": "Księgi poetyckie",
+      "major_prophets": "Prorocy więksi",
+      "minor_prophets": "Prorocy mniejsi",
+      "gospels": "Ewangelie",
+      "general_epistles": "Listy powszechne",
+      "pauline_epistles": "Listy św. Pawła"
+    }
+  },
+  "du": {
+    "toc": "Inhoud",
+    "old_testament": "Oude Testament",
+    "new_testament": "Nieuwe Testament",
+    "chapter": "Hoofdstuk",
+    "psalm": "Psalm",
+    "back_to_toc": "Inhoud",
+    "sections": {
+      "pentateuch": "Pentateuch",
+      "historical": "Historische boeken",
+      "poetic": "Poëtische boeken",
+      "major_prophets": "Grote profeten",
+      "minor_prophets": "Kleine profeten",
+      "gospels": "Evangeliën",
+      "general_epistles": "Algemene brieven",
+      "pauline_epistles": "Brieven van Paulus"
+    }
+  },
+  "cs": {
+    "toc": "Obsah",
+    "old_testament": "Starý zákon",
+    "new_testament": "Nový zákon",
+    "chapter": "Kapitola",
+    "psalm": "Žalm",
+    "back_to_toc": "Obsah",
+    "sections": {
+      "pentateuch": "Pentateuch",
+      "historical": "Historické knihy",
+      "poetic": "Básnické knihy",
+      "major_prophets": "Velcí proroci",
+      "minor_prophets": "Malí proroci",
+      "gospels": "Evangelia",
+      "general_epistles": "Obecné listy",
+      "pauline_epistles": "Listy apoštola Pavla"
+    }
+  },
+  "sk": {
+    "toc": "Obsah",
+    "old_testament": "Starý zákon",
+    "new_testament": "Nový zákon",
+    "chapter": "Kapitola",
+    "psalm": "Žalm",
+    "back_to_toc": "Obsah",
+    "sections": {
+      "pentateuch": "Pentateuch",
+      "historical": "Historické knihy",
+      "poetic": "Básnické knihy",
+      "major_prophets": "Veľkí proroci",
+      "minor_prophets": "Malí proroci",
+      "gospels": "Evanjeliá",
+      "general_epistles": "Katolícke listy",
+      "pauline_epistles": "Listy apoštola Pavla"
+    }
+  },
+  "ro": {
+    "toc": "Cuprins",
+    "old_testament": "Vechiul Testament",
+    "new_testament": "Noul Testament",
+    "chapter": "Capitolul",
+    "psalm": "Psalmul",
+    "back_to_toc": "Cuprins",
+    "sections": {
+      "pentateuch": "Pentateuhul",
+      "historical": "Cărțile istorice",
+      "poetic": "Cărțile poetice",
+      "major_prophets": "Profeții mari",
+      "minor_prophets": "Profeții mici",
+      "gospels": "Evangheliile",
+      "general_epistles": "Epistolele sobornicești",
+      "pauline_epistles": "Epistolele lui Pavel"
+    }
+  },
+  "hu": {
+    "toc": "Tartalom",
+    "old_testament": "Ószövetség",
+    "new_testament": "Újszövetség",
+    "chapter": "Fejezet",
+    "psalm": "Zsoltár",
+    "back_to_toc": "Tartalom",
+    "sections": {
+      "pentateuch": "Mózes öt könyve",
+      "historical": "Történeti könyvek",
+      "poetic": "Költői könyvek",
+      "major_prophets": "Nagypróféták",
+      "minor_prophets": "Kispróféták",
+      "gospels": "Evangéliumok",
+      "general_epistles": "Közönséges levelek",
+      "pauline_epistles": "Pál levelei"
+    }
+  },
+  "fi": {
+    "toc": "Sisällys",
+    "old_testament": "Vanha testamentti",
+    "new_testament": "Uusi testamentti",
+    "chapter": "Luku",
+    "psalm": "Psalmi",
+    "back_to_toc": "Sisällys",
+    "sections": {
+      "pentateuch": "Mooseksen kirjat",
+      "historical": "Historialliset kirjat",
+      "poetic": "Runolliset kirjat",
+      "major_prophets": "Suuret profeetat",
+      "minor_prophets": "Pienet profeetat",
+      "gospels": "Evankeliumit",
+      "general_epistles": "Yleiset kirjeet",
+      "pauline_epistles": "Paavalin kirjeet"
+    }
+  },
+  "sv": {
+    "toc": "Innehåll",
+    "old_testament": "Gamla testamentet",
+    "new_testament": "Nya testamentet",
+    "chapter": "Kapitel",
+    "psalm": "Psalm",
+    "back_to_toc": "Innehåll",
+    "sections": {
+      "pentateuch": "Moseböckerna",
+      "historical": "Historiska böcker",
+      "poetic": "Poetiska böcker",
+      "major_prophets": "Stora profeter",
+      "minor_prophets": "Små profeter",
+      "gospels": "Evangelierna",
+      "general_epistles": "Allmänna brev",
+      "pauline_epistles": "Paulus brev"
+    }
+  },
+  "no": {
+    "toc": "Innhold",
+    "old_testament": "Det gamle testamente",
+    "new_testament": "Det nye testamente",
+    "chapter": "Kapittel",
+    "psalm": "Salme",
+    "back_to_toc": "Innhold",
+    "sections": {
+      "pentateuch": "Mosebøkene",
+      "historical": "Historiske bøker",
+      "poetic": "Poetiske bøker",
+      "major_prophets": "Store profeter",
+      "minor_prophets": "Små profeter",
+      "gospels": "Evangeliene",
+      "general_epistles": "Katolske brev",
+      "pauline_epistles": "Paulus' brev"
+    }
+  },
+  "da": {
+    "toc": "Indhold",
+    "old_testament": "Det Gamle Testamente",
+    "new_testament": "Det Nye Testamente",
+    "chapter": "Kapitel",
+    "psalm": "Salme",
+    "back_to_toc": "Indhold",
+    "sections": {
+      "pentateuch": "Mosebøgerne",
+      "historical": "Historiske bøger",
+      "poetic": "Poetiske bøger",
+      "major_prophets": "Store profeter",
+      "minor_prophets": "Små profeter",
+      "gospels": "Evangelierne",
+      "general_epistles": "Katolske breve",
+      "pauline_epistles": "Paulus' breve"
+    }
+  },
+  "gr": {
+    "toc": "Περιεχόμενα",
+    "old_testament": "Παλαιά Διαθήκη",
+    "new_testament": "Καινή Διαθήκη",
+    "chapter": "Κεφάλαιο",
+    "psalm": "Ψαλμός",
+    "back_to_toc": "Περιεχόμενα",
+    "sections": {
+      "pentateuch": "Πεντάτευχος",
+      "historical": "Ιστορικά βιβλία",
+      "poetic": "Ποιητικά βιβλία",
+      "major_prophets": "Μεγάλοι προφήτες",
+      "minor_prophets": "Μικροί προφήτες",
+      "gospels": "Ευαγγέλια",
+      "general_epistles": "Καθολικές επιστολές",
+      "pauline_epistles": "Επιστολές Παύλου"
+    }
+  },
+  "tr": {
+    "toc": "İçindekiler",
+    "old_testament": "Eski Antlaşma",
+    "new_testament": "Yeni Antlaşma",
+    "chapter": "Bölüm",
+    "psalm": "Mezmur",
+    "back_to_toc": "İçindekiler",
+    "sections": {
+      "pentateuch": "Tevrat",
+      "historical": "Tarihsel Kitaplar",
+      "poetic": "Şiirsel Kitaplar",
+      "major_prophets": "Büyük Peygamberler",
+      "minor_prophets": "Küçük Peygamberler",
+      "gospels": "İnciller",
+      "general_epistles": "Genel Mektuplar",
+      "pauline_epistles": "Pavlus'un Mektupları"
+    }
+  },
+  "az": {
+    "toc": "Mündəricat",
+    "old_testament": "Əhdi-Ətiq",
+    "new_testament": "Əhdi-Cədid",
+    "chapter": "Fəsil",
+    "psalm": "Zəbur",
+    "back_to_toc": "Mündəricat",
+    "sections": {
+      "pentateuch": "Tövrat",
+      "historical": "Tarixi kitablar",
+      "poetic": "Şeir kitabları",
+      "major_prophets": "Böyük peyğəmbərlər",
+      "minor_prophets": "Kiçik peyğəmbərlər",
+      "gospels": "İncillər",
+      "general_epistles": "Ümumi məktublar",
+      "pauline_epistles": "Pavelin məktubları"
+    }
+  },
+  "kk": {
+    "toc": "Мазмұны",
+    "old_testament": "Көне өсиет",
+    "new_testament": "Жаңа өсиет",
+    "chapter": "Тарау",
+    "psalm": "Забур",
+    "back_to_toc": "Мазмұны",
+    "sections": {
+      "pentateuch": "Таурат",
+      "historical": "Тарихи кітаптар",
+      "poetic": "Поэтикалық кітаптар",
+      "major_prophets": "Үлкен пайғамбарлар",
+      "minor_prophets": "Кіші пайғамбарлар",
+      "gospels": "Ізгі хабарлар",
+      "general_epistles": "Жалпы хаттар",
+      "pauline_epistles": "Пауылдың хаттары"
+    }
+  },
+  "ky": {
+    "toc": "Мазмуну",
+    "old_testament": "Байыркы Келишим",
+    "new_testament": "Жаңы Келишим",
+    "chapter": "Бөлүм",
+    "psalm": "Забур",
+    "back_to_toc": "Мазмуну"
+  },
+  "uz": {
+    "toc": "Мундарижа",
+    "old_testament": "Қадимги Аҳд",
+    "new_testament": "Янги Аҳд",
+    "chapter": "Боб",
+    "psalm": "Забур",
+    "back_to_toc": "Мундарижа"
+  },
+  "tt": {
+    "toc": "Эчтәлек",
+    "old_testament": "Иске Гаһед",
+    "new_testament": "Яңа Гаһед",
+    "chapter": "Бүлек",
+    "psalm": "Мәдхия",
+    "back_to_toc": "Эчтәлек"
+  },
+  "ba": {
+    "toc": "Йөкмәткеһе",
+    "old_testament": "Иҫке Ғәһед",
+    "new_testament": "Яңы Ғәһед",
+    "chapter": "Бүлек",
+    "psalm": "Мәҙхиә",
+    "back_to_toc": "Йөкмәткеһе"
+  },
+  "cv": {
+    "toc": "Тупмалли",
+    "old_testament": "Кивӗ Халал",
+    "new_testament": "Ҫӗнӗ Халал",
+    "chapter": "Сыпӑк",
+    "psalm": "Псалом",
+    "back_to_toc": "Тупмалли"
+  },
+  "tg": {
+    "toc": "Мундариҷа",
+    "old_testament": "Аҳди Қадим",
+    "new_testament": "Аҳди Ҷадид",
+    "chapter": "Боб",
+    "psalm": "Забур",
+    "back_to_toc": "Мундариҷа"
+  },
+  "tk": {
+    "toc": "Мазмуны",
+    "old_testament": "Көне Әхт",
+    "new_testament": "Тәзе Әхт",
+    "chapter": "Бап",
+    "psalm": "Зебур",
+    "back_to_toc": "Мазмуны"
+  },
+  "mn": {
+    "toc": "Агуулга",
+    "old_testament": "Хуучин Гэрээ",
+    "new_testament": "Шинэ Гэрээ",
+    "chapter": "Бүлэг",
+    "psalm": "Дуулал",
+    "back_to_toc": "Агуулга"
+  },
+  "ce": {
+    "toc": "Чулацам",
+    "old_testament": "Шира Весет",
+    "new_testament": "Керла Весет",
+    "chapter": "Корта",
+    "psalm": "Забур",
+    "back_to_toc": "Чулацам"
+  },
+  "hy": {
+    "toc": "Բովանդակություն",
+    "old_testament": "Հին Կտակարան",
+    "new_testament": "Նոր Կտակարան",
+    "chapter": "Գլուխ",
+    "psalm": "Սաղմոս",
+    "back_to_toc": "Բովանդակություն",
+    "sections": {
+      "pentateuch": "Հնգամատյան",
+      "historical": "Պատմական գրքեր",
+      "poetic": "Իմաստության գրքեր",
+      "major_prophets": "Մեծ մարգարեներ",
+      "minor_prophets": "Փոքր մարգարեներ",
+      "gospels": "Ավետարաններ",
+      "general_epistles": "Ընդհանրական թղթեր",
+      "pauline_epistles": "Պողոս առաքյալի թղթերը"
+    }
+  },
+  "ka": {
+    "toc": "სარჩევი",
+    "old_testament": "ძველი აღთქმა",
+    "new_testament": "ახალი აღთქმა",
+    "chapter": "თავი",
+    "psalm": "ფსალმუნი",
+    "back_to_toc": "სარჩევი",
+    "sections": {
+      "pentateuch": "ხუთწიგნეული",
+      "historical": "ისტორიული წიგნები",
+      "poetic": "პოეტური წიგნები",
+      "major_prophets": "დიდი წინასწარმეტყველნი",
+      "minor_prophets": "მცირე წინასწარმეტყველნი",
+      "gospels": "სახარებანი",
+      "general_epistles": "კათოლიკე ეპისტოლენი",
+      "pauline_epistles": "პავლე მოციქულის ეპისტოლენი"
+    }
+  },
+  "ara": {
+    "toc": "الفهرس",
+    "old_testament": "العهد القديم",
+    "new_testament": "العهد الجديد",
+    "chapter": "إصحاح",
+    "psalm": "مزمور",
+    "back_to_toc": "الفهرس",
+    "search_hint": "التنقل: القائمة الجانبية اليسرى • البحث في النص: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "أسفار موسى الخمسة",
+      "historical": "الأسفار التاريخية",
+      "poetic": "الأسفار الشعرية",
+      "major_prophets": "الأنبياء الكبار",
+      "minor_prophets": "الأنبياء الصغار",
+      "gospels": "الأناجيل",
+      "general_epistles": "الرسائل الجامعة",
+      "pauline_epistles": "رسائل بولس الرسول"
+    }
+  },
+  "fa": {
+    "toc": "فهرست",
+    "old_testament": "عهد عتیق",
+    "new_testament": "عهد جدید",
+    "chapter": "باب",
+    "psalm": "مزمور",
+    "back_to_toc": "فهرست",
+    "sections": {
+      "pentateuch": "تورات",
+      "historical": "کتب تاریخی",
+      "poetic": "کتب شاعرانه",
+      "major_prophets": "انبیای بزرگ",
+      "minor_prophets": "انبیای کوچک",
+      "gospels": "اناجیل",
+      "general_epistles": "رسائل عام",
+      "pauline_epistles": "رسائل پولس"
+    }
+  },
+  "ur": {
+    "toc": "فہرست",
+    "old_testament": "عہدِ عتیق",
+    "new_testament": "عہدِ جدید",
+    "chapter": "باب",
+    "psalm": "زبور",
+    "back_to_toc": "فہرست",
+    "sections": {
+      "pentateuch": "توریت",
+      "historical": "تاریخی کتب",
+      "poetic": "شاعرانہ کتب",
+      "major_prophets": "بڑے انبیاء",
+      "minor_prophets": "چھوٹے انبیاء",
+      "gospels": "اناجیل",
+      "general_epistles": "عام خطوط",
+      "pauline_epistles": "پولس کے خطوط"
+    }
+  },
+  "ps": {
+    "toc": "فهرست",
+    "old_testament": "زوړ عهد",
+    "new_testament": "نوی عهد",
+    "chapter": "باب",
+    "psalm": "زبور",
+    "back_to_toc": "فهرست"
+  },
+  "sd": {
+    "toc": "فهرست",
+    "old_testament": "پراڻو عهدنامو",
+    "new_testament": "نئون عهدنامو",
+    "chapter": "باب",
+    "psalm": "زبور",
+    "back_to_toc": "فهرست"
+  },
+  "ku": {
+    "toc": "پێڕست",
+    "old_testament": "پەیمانی کۆن",
+    "new_testament": "پەیمانی نوێ",
+    "chapter": "بەش",
+    "psalm": "زەبوور",
+    "back_to_toc": "پێڕست"
+  },
+  "ug": {
+    "toc": "مۇندەرىجە",
+    "old_testament": "كونا ئەھدە",
+    "new_testament": "يېڭى ئەھدە",
+    "chapter": "باب",
+    "psalm": "زەبۇر",
+    "back_to_toc": "مۇندەرىجە"
+  },
+  "heb": {
+    "toc": "תוכן העניינים",
+    "old_testament": "התנ\"ך",
+    "new_testament": "הברית החדשה",
+    "chapter": "פרק",
+    "psalm": "מזמור",
+    "back_to_toc": "תוכן",
+    "sections": {
+      "pentateuch": "תורה",
+      "historical": "ספרי היסטוריה",
+      "poetic": "ספרי שירה וחוכמה",
+      "major_prophets": "נביאים גדולים",
+      "minor_prophets": "תרי עשר",
+      "gospels": "הבשורות",
+      "general_epistles": "האיגרות הכלליות",
+      "pauline_epistles": "איגרות פאולוס"
+    }
+  },
+  "syr": {
+    "toc": "ܦܗܪܣܐ",
+    "old_testament": "ܕܝܬܩܐ ܥܬܝܩܬܐ",
+    "new_testament": "ܕܝܬܩܐ ܚܕܬܐ",
+    "chapter": "ܩܦܠܐܘܢ",
+    "psalm": "ܡܙܡܘܪܐ",
+    "back_to_toc": "ܦܗܪܣܐ"
+  },
+  "zh": {
+    "toc": "目录",
+    "old_testament": "旧约全书",
+    "new_testament": "新约全书",
+    "chapter": "章",
+    "psalm": "篇",
+    "back_to_toc": "目录",
+    "search_hint": "导航：左侧书签栏 • 全文搜索：Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "摩西五经",
+      "historical": "历史书",
+      "poetic": "诗歌智慧书",
+      "major_prophets": "大先知书",
+      "minor_prophets": "小先知书",
+      "gospels": "福音书",
+      "general_epistles": "普通书信",
+      "pauline_epistles": "保罗书信"
+    }
+  },
+  "jap": {
+    "toc": "目次",
+    "old_testament": "旧約聖書",
+    "new_testament": "新約聖書",
+    "chapter": "章",
+    "psalm": "篇",
+    "back_to_toc": "目次",
+    "search_hint": "ナビゲーション：左のしおりパネル • 全文検索：Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "モーセ五書",
+      "historical": "歴史書",
+      "poetic": "詩歌・知恵文学",
+      "major_prophets": "大預言書",
+      "minor_prophets": "小預言書",
+      "gospels": "福音書",
+      "general_epistles": "公同書簡",
+      "pauline_epistles": "パウロ書簡"
+    }
+  },
+  "ko": {
+    "toc": "목차",
+    "old_testament": "구약성경",
+    "new_testament": "신약성경",
+    "chapter": "장",
+    "psalm": "편",
+    "back_to_toc": "목차",
+    "search_hint": "탐색: 왼쪽 책갈피 패널 • 전체 검색: Ctrl+F / Cmd+F",
+    "sections": {
+      "pentateuch": "모세오경",
+      "historical": "역사서",
+      "poetic": "시가서",
+      "major_prophets": "대선지서",
+      "minor_prophets": "소선지서",
+      "gospels": "복음서",
+      "general_epistles": "공동서신",
+      "pauline_epistles": "바울서신"
+    }
+  },
+  "hin": {
+    "toc": "विषय-सूची",
+    "old_testament": "पुराना नियम",
+    "new_testament": "नया नियम",
+    "chapter": "अध्याय",
+    "psalm": "भजन",
+    "back_to_toc": "सूची",
+    "sections": {
+      "pentateuch": "व्यवस्था के ग्रन्थ",
+      "historical": "इतिहास के ग्रन्थ",
+      "poetic": "काव्य ग्रन्थ",
+      "major_prophets": "बड़े भविष्यद्वक्ता",
+      "minor_prophets": "छोटे भविष्यद्वक्ता",
+      "gospels": "सुसमाचार",
+      "general_epistles": "सामान्य पत्रियाँ",
+      "pauline_epistles": "पौलुस की पत्रियाँ"
+    }
+  },
+  "mr": {
+    "toc": "अनुक्रमणिका",
+    "old_testament": "जुना करार",
+    "new_testament": "नवा करार",
+    "chapter": "अध्याय",
+    "psalm": "स्तोत्र",
+    "back_to_toc": "अनुक्रमणिका"
+  },
+  "ne": {
+    "toc": "विषय-सूची",
+    "old_testament": "पुरानो करार",
+    "new_testament": "नयाँ करार",
+    "chapter": "अध्याय",
+    "psalm": "भजन",
+    "back_to_toc": "सूची"
+  },
+  "bn": {
+    "toc": "সূচীপত্র",
+    "old_testament": "পুরাতন নিয়ম",
+    "new_testament": "নূতন নিয়ম",
+    "chapter": "অধ্যায়",
+    "psalm": "গীত",
+    "back_to_toc": "সূচীপত্র"
+  },
+  "as": {
+    "toc": "সূচীপত্ৰ",
+    "old_testament": "পুৰণি নিয়ম",
+    "new_testament": "নতুন নিয়ম",
+    "chapter": "অধ্যায়",
+    "psalm": "গীত",
+    "back_to_toc": "সূচীপত্ৰ"
+  },
+  "gu": {
+    "toc": "અનુક્રમણિકા",
+    "old_testament": "જૂનો કરાર",
+    "new_testament": "નવો કરાર",
+    "chapter": "અધ્યાય",
+    "psalm": "ગીત",
+    "back_to_toc": "અનુક્રમણિકા"
+  },
+  "pa": {
+    "toc": "ਤਤਕਰਾ",
+    "old_testament": "ਪੁਰਾਣਾ ਨੇਮ",
+    "new_testament": "ਨਵਾਂ ਨੇਮ",
+    "chapter": "ਅਧਿਆਇ",
+    "psalm": "ਜ਼ਬੂਰ",
+    "back_to_toc": "ਤਤਕਰਾ"
+  },
+  "or": {
+    "toc": "ସୂଚୀପତ୍ର",
+    "old_testament": "ପୁରାତନ ନିୟମ",
+    "new_testament": "ନୂତନ ନିୟମ",
+    "chapter": "ଅଧ୍ୟାୟ",
+    "psalm": "ଗୀତସଂହିତା",
+    "back_to_toc": "ସୂଚୀପତ୍ର"
+  },
+  "tam": {
+    "toc": "உள்ளடக்கம்",
+    "old_testament": "பழைய ஏற்பாடு",
+    "new_testament": "புதிய ஏற்பாடு",
+    "chapter": "அதிகாரம்",
+    "psalm": "சங்கீதம்",
+    "back_to_toc": "உள்ளடக்கம்"
+  },
+  "te": {
+    "toc": "విషయ సూచిక",
+    "old_testament": "పాత నిబంధన",
+    "new_testament": "కొత్త నిబంధన",
+    "chapter": "అధ్యాయము",
+    "psalm": "కీర్తన",
+    "back_to_toc": "సూచిక"
+  },
+  "kn": {
+    "toc": "ಪರಿವಿಡಿ",
+    "old_testament": "ಹಳೆಯ ಒಡಂಬಡಿಕೆ",
+    "new_testament": "ಹೊಸ ಒಡಂಬಡಿಕೆ",
+    "chapter": "ಅಧ್ಯಾಯ",
+    "psalm": "ಕೀರ್ತನೆ",
+    "back_to_toc": "ಪರಿವಿಡಿ"
+  },
+  "ml": {
+    "toc": "ഉള്ളടക്കം",
+    "old_testament": "പഴയ നിയമം",
+    "new_testament": "പുതിയ നിയമം",
+    "chapter": "അദ്ധ്യായം",
+    "psalm": "സങ്കീർത്തനം",
+    "back_to_toc": "ഉള്ളടക്കം"
+  },
+  "si": {
+    "toc": "පටුන",
+    "old_testament": "පරණ ගිවිසුම",
+    "new_testament": "අලුත් ගිවිසුම",
+    "chapter": "පරිච්ඡේදය",
+    "psalm": "ගීතාවලිය",
+    "back_to_toc": "පටුන"
+  },
+  "th": {
+    "toc": "สารบัญ",
+    "old_testament": "พันธสัญญาเดิม",
+    "new_testament": "พันธสัญญาใหม่",
+    "chapter": "บทที่",
+    "psalm": "สดุดี",
+    "back_to_toc": "สารบัญ"
+  },
+  "lo": {
+    "toc": "ສາລະບານ",
+    "old_testament": "ພຣະຄຳພີເດີມ",
+    "new_testament": "ພຣະຄຳພີໃໝ່",
+    "chapter": "ບົດ",
+    "psalm": "ເພງສັນລະເສີນ",
+    "back_to_toc": "ສາລະບານ"
+  },
+  "km": {
+    "toc": "មាតិកា",
+    "old_testament": "ព្រះគម្ពីរសញ្ញាចាស់",
+    "new_testament": "ព្រះគម្ពីរសញ្ញាថ្មី",
+    "chapter": "ជំពូក",
+    "psalm": "ទំនុកតម្កើង",
+    "back_to_toc": "មាតិកា"
+  },
+  "my": {
+    "toc": "မာတိကာ",
+    "old_testament": "ဓမ္မဟောင်းကျမ်း",
+    "new_testament": "ဓမ္မသစ်ကျမ်း",
+    "chapter": "အခန်းကြီး",
+    "psalm": "ဆာလံ",
+    "back_to_toc": "မာတိကာ"
+  },
+  "vi": {
+    "toc": "Mục lục",
+    "old_testament": "Cựu Ước",
+    "new_testament": "Tân Ước",
+    "chapter": "Chương",
+    "psalm": "Thi Thiên",
+    "back_to_toc": "Mục lục",
+    "sections": {
+      "pentateuch": "Ngũ Kinh",
+      "historical": "Sách Lịch Sử",
+      "poetic": "Sách Thơ Ca",
+      "major_prophets": "Đại Tiên Tri",
+      "minor_prophets": "Tiểu Tiên Tri",
+      "gospels": "Sách Phúc Âm",
+      "general_epistles": "Thư Tín Chung",
+      "pauline_epistles": "Thư Tín Phao-lô"
+    }
+  },
+  "id": {
+    "toc": "Daftar Isi",
+    "old_testament": "Perjanjian Lama",
+    "new_testament": "Perjanjian Baru",
+    "chapter": "Pasal",
+    "psalm": "Mazmur",
+    "back_to_toc": "Daftar Isi",
+    "sections": {
+      "pentateuch": "Taurat",
+      "historical": "Kitab Sejarah",
+      "poetic": "Kitab Puisi",
+      "major_prophets": "Nabi-nabi Besar",
+      "minor_prophets": "Nabi-nabi Kecil",
+      "gospels": "Injil",
+      "general_epistles": "Surat-surat Umum",
+      "pauline_epistles": "Surat-surat Paulus"
+    }
+  },
+  "ms": {
+    "toc": "Kandungan",
+    "old_testament": "Perjanjian Lama",
+    "new_testament": "Perjanjian Baru",
+    "chapter": "Bab",
+    "psalm": "Mazmur",
+    "back_to_toc": "Kandungan"
+  },
+  "tl": {
+    "toc": "Talaan ng Nilalaman",
+    "old_testament": "Lumang Tipan",
+    "new_testament": "Bagong Tipan",
+    "chapter": "Kabanata",
+    "psalm": "Awit",
+    "back_to_toc": "Nilalaman"
+  },
+  "ceb": {
+    "toc": "Talaan sa Sulod",
+    "old_testament": "Daang Tugon",
+    "new_testament": "Bag-ong Tugon",
+    "chapter": "Kapitulo",
+    "psalm": "Salmo",
+    "back_to_toc": "Sulod"
+  },
+  "am": {
+    "toc": "ማውጫ",
+    "old_testament": "ብሉይ ኪዳን",
+    "new_testament": "አዲስ ኪዳን",
+    "chapter": "ምዕራፍ",
+    "psalm": "መዝሙር",
+    "back_to_toc": "ማውጫ"
+  },
+  "ti": {
+    "toc": "መውጽኢ",
+    "old_testament": "ብሉይ ኪዳን",
+    "new_testament": "ሓዲሽ ኪዳን",
+    "chapter": "ምዕራፍ",
+    "psalm": "መዝሙር",
+    "back_to_toc": "መውጽኢ"
+  },
+  "sw": {
+    "toc": "Yaliyomo",
+    "old_testament": "Agano la Kale",
+    "new_testament": "Agano Jipya",
+    "chapter": "Sura",
+    "psalm": "Zaburi",
+    "back_to_toc": "Yaliyomo"
+  },
+  "af": {
+    "toc": "Inhoud",
+    "old_testament": "Ou Testament",
+    "new_testament": "Nuwe Testament",
+    "chapter": "Hoofstuk",
+    "psalm": "Psalm",
+    "back_to_toc": "Inhoud"
+  },
+  "la": {
+    "toc": "Index",
+    "old_testament": "Vetus Testamentum",
+    "new_testament": "Novum Testamentum",
+    "chapter": "Caput",
+    "psalm": "Psalmus",
+    "back_to_toc": "Index"
+  },
+  "eo": {
+    "toc": "Enhavo",
+    "old_testament": "Malnova Testamento",
+    "new_testament": "Nova Testamento",
+    "chapter": "Ĉapitro",
+    "psalm": "Psalmo",
+    "back_to_toc": "Enhavo"
+  },
+  "hr": {
+    "toc": "Sadržaj",
+    "old_testament": "Stari zavjet",
+    "new_testament": "Novi zavjet",
+    "chapter": "Poglavlje",
+    "psalm": "Psalam",
+    "back_to_toc": "Sadržaj"
+  },
+  "bs": {
+    "toc": "Sadržaj",
+    "old_testament": "Stari zavjet",
+    "new_testament": "Novi zavjet",
+    "chapter": "Poglavlje",
+    "psalm": "Psalam",
+    "back_to_toc": "Sadržaj"
+  },
+  "sl": {
+    "toc": "Kazalo",
+    "old_testament": "Stara zaveza",
+    "new_testament": "Nova zaveza",
+    "chapter": "Poglavje",
+    "psalm": "Psalm",
+    "back_to_toc": "Kazalo"
+  },
+  "et": {
+    "toc": "Sisukord",
+    "old_testament": "Vana Testament",
+    "new_testament": "Uus Testament",
+    "chapter": "Peatükk",
+    "psalm": "Psalm",
+    "back_to_toc": "Sisukord"
+  },
+  "lv": {
+    "toc": "Saturs",
+    "old_testament": "Vecā Derība",
+    "new_testament": "Jaunā Derība",
+    "chapter": "Nodaļa",
+    "psalm": "Psalms",
+    "back_to_toc": "Saturs"
+  },
+  "lt": {
+    "toc": "Turinys",
+    "old_testament": "Senasis Testamentas",
+    "new_testament": "Naujasis Testamentas",
+    "chapter": "Skyrius",
+    "psalm": "Psalmė",
+    "back_to_toc": "Turinys"
+  },
+  "sq": {
+    "toc": "Përmbajtja",
+    "old_testament": "Dhjata e Vjetër",
+    "new_testament": "Dhjata e Re",
+    "chapter": "Kapitulli",
+    "psalm": "Psalmi",
+    "back_to_toc": "Përmbajtja"
+  },
+  "ca": {
+    "toc": "Índex",
+    "old_testament": "Antic Testament",
+    "new_testament": "Nou Testament",
+    "chapter": "Capítol",
+    "psalm": "Salm",
+    "back_to_toc": "Índex"
+  },
+  "gl": {
+    "toc": "Índice",
+    "old_testament": "Antigo Testamento",
+    "new_testament": "Novo Testamento",
+    "chapter": "Capítulo",
+    "psalm": "Salmo",
+    "back_to_toc": "Índice"
+  },
+  "eu": {
+    "toc": "Aurkibidea",
+    "old_testament": "Itun Zaharra",
+    "new_testament": "Itun Berria",
+    "chapter": "Kapitulua",
+    "psalm": "Salmoa",
+    "back_to_toc": "Aurkibidea"
+  },
+  "is": {
+    "toc": "Efnisyfirlit",
+    "old_testament": "Gamla testamentið",
+    "new_testament": "Nýja testamentið",
+    "chapter": "Kafli",
+    "psalm": "Sálmur",
+    "back_to_toc": "Efnisyfirlit"
+  },
+  "ga": {
+    "toc": "Clár Ábhair",
+    "old_testament": "An Sean-Tiomna",
+    "new_testament": "An Tiomna Nua",
+    "chapter": "Caibidil",
+    "psalm": "Salm",
+    "back_to_toc": "Clár Ábhair"
+  },
+  "gd": {
+    "toc": "Clàr-innse",
+    "old_testament": "An Seann Tiomnadh",
+    "new_testament": "An Tiomnadh Nuadh",
+    "chapter": "Caibideil",
+    "psalm": "Salm",
+    "back_to_toc": "Clàr-innse"
+  },
+  "cy": {
+    "toc": "Cynnwys",
+    "old_testament": "Yr Hen Destament",
+    "new_testament": "Y Testament Newydd",
+    "chapter": "Pennod",
+    "psalm": "Salm",
+    "back_to_toc": "Cynnwys"
+  },
+  "mt": {
+    "toc": "Werrej",
+    "old_testament": "It-Testment il-Qadim",
+    "new_testament": "It-Testment il-Ġdid",
+    "chapter": "Kapitlu",
+    "psalm": "Salm",
+    "back_to_toc": "Werrej"
+  },
+  "ht": {
+    "toc": "Tab kontni",
+    "old_testament": "Ansyen Testaman",
+    "new_testament": "Nouvo Testaman",
+    "chapter": "Chapit",
+    "psalm": "Sòm",
+    "back_to_toc": "Kontni"
+  },
+  "jv": {
+    "toc": "Daftar Isi",
+    "old_testament": "Prajanjian Lawas",
+    "new_testament": "Prajanjian Anyar",
+    "chapter": "Bab",
+    "psalm": "Jabur",
+    "back_to_toc": "Daftar Isi"
+  },
+  "su": {
+    "toc": "Daptar Eusi",
+    "old_testament": "Perjangjian Heubeul",
+    "new_testament": "Perjangjian Anyar",
+    "chapter": "Pasal",
+    "psalm": "Jabur",
+    "back_to_toc": "Daptar Eusi"
+  },
+  "mg": {
+    "toc": "Fizahan-takelaka",
+    "old_testament": "Testamenta Taloha",
+    "new_testament": "Testamenta Vaovao",
+    "chapter": "Toko",
+    "psalm": "Salamo",
+    "back_to_toc": "Fizahan-takelaka"
+  },
+  "mi": {
+    "toc": "Rārangi Upoko",
+    "old_testament": "Te Kawenata Tawhito",
+    "new_testament": "Te Kawenata Hou",
+    "chapter": "Upoko",
+    "psalm": "Waiata",
+    "back_to_toc": "Rārangi"
+  },
+  "ha": {
+    "toc": "Abubuwan ciki",
+    "old_testament": "Tsohon Alkawari",
+    "new_testament": "Sabon Alkawari",
+    "chapter": "Sura",
+    "psalm": "Zabura",
+    "back_to_toc": "Abubuwan ciki"
+  },
+  "yo": {
+    "toc": "Àkóónú",
+    "old_testament": "Májẹ̀mú Láéláé",
+    "new_testament": "Májẹ̀mú Tuntun",
+    "chapter": "Orí",
+    "psalm": "Orin Dáfídì",
+    "back_to_toc": "Àkóónú"
+  },
+  "ig": {
+    "toc": "Ndekọ",
+    "old_testament": "Agba Ochie",
+    "new_testament": "Agba Ọhụrụ",
+    "chapter": "Isi",
+    "psalm": "Abụ Ọma",
+    "back_to_toc": "Ndekọ"
+  },
+  "zu": {
+    "toc": "Okuqukethwe",
+    "old_testament": "ITestamente Elidala",
+    "new_testament": "ITestamente Elisha",
+    "chapter": "Isahluko",
+    "psalm": "IHubo",
+    "back_to_toc": "Okuqukethwe"
+  },
+  "xh": {
+    "toc": "Iziqulatho",
+    "old_testament": "ITestamente Endala",
+    "new_testament": "ITestamente Entsha",
+    "chapter": "Isahluko",
+    "psalm": "INdumiso",
+    "back_to_toc": "Iziqulatho"
+  },
+  "sn": {
+    "toc": "Zvirimo",
+    "old_testament": "Testamende Yekare",
+    "new_testament": "Testamende Itsva",
+    "chapter": "Chitsauko",
+    "psalm": "Pisarema",
+    "back_to_toc": "Zvirimo"
+  },
+  "rw": {
+    "toc": "Ibikubiyemo",
+    "old_testament": "Isezerano rya Kera",
+    "new_testament": "Isezerano Rishya",
+    "chapter": "Igice",
+    "psalm": "Zaburi",
+    "back_to_toc": "Ibikubiyemo"
+  },
+  "ln": {
+    "toc": "Bikoma",
+    "old_testament": "Kondimana ya Kala",
+    "new_testament": "Kondimana ya Sika",
+    "chapter": "Mokapo",
+    "psalm": "Nzembo",
+    "back_to_toc": "Bikoma"
+  },
+  "so": {
+    "toc": "Tusaha",
+    "old_testament": "Axdigii Hore",
+    "new_testament": "Axdiga Cusub",
+    "chapter": "Cutub",
+    "psalm": "Sabuur",
+    "back_to_toc": "Tusaha"
+  },
+  "om": {
+    "toc": "Baafata",
+    "old_testament": "Kakuu Moofaa",
+    "new_testament": "Kakuu Haaraa",
+    "chapter": "Boqonnaa",
+    "psalm": "Faarfannaa",
+    "back_to_toc": "Baafata"
+  },
+  "gn": {
+    "toc": "Kuaapyrã",
+    "old_testament": "Ñe'ẽngue Ymaguare",
+    "new_testament": "Ñe'ẽngue Pyahu",
+    "chapter": "Mboja'o",
+    "psalm": "Salmo",
+    "back_to_toc": "Kuaapyrã"
+  },
+  "qu": {
+    "toc": "Qillqasqakuna",
+    "old_testament": "Ñawpa Testamentu",
+    "new_testament": "Musuq Testamentu",
+    "chapter": "Kapitulu",
+    "psalm": "Salmo",
+    "back_to_toc": "Qillqasqakuna"
+  }
+}
