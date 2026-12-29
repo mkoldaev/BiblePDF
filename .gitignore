@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .build/
 *.tmp.pdf
+.metadata_never_index
